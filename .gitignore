@@ -1,0 +1,32 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.ipynb_checkpoints/
+
+# Data & outputs (large / generated)
+data/raw/**
+data/processed/**
+data/download/cache/**
+outputs/checkpoints/*.pt
+outputs/results/*
+outputs/figures/*
+!data/raw/.gitkeep
+!**/.gitkeep
+
+# Demo generated assets (regenerable via scripts/create_synthetic_demo_data.py)
+demo/assets/sample_images/*.tif
+demo/assets/sample_images/*.png
+demo/assets/sample_images/*.npz
+
+# Env
+.venv/
+venv/
+.env
+wandb/
+
+# OS
+.DS_Store
